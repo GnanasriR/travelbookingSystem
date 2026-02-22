@@ -1,0 +1,215 @@
+/* ========== GLOBAL ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* ===== HOME BACKGROUND IMAGE ===== */
+
+.home-bg {
+    background: url('../view/flight.jpg') no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+}
+
+/* Dark overlay for opacity effect */
+.home-bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.55);  /* opacity layer */
+    z-index: 0;
+}
+h2{
+	margin-top:30px;
+	color:#0077b6; 
+}
+/* Content above overlay */
+.home-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    margin-top: 120px;
+    color: white;
+}
+
+.home-content h1 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+/* Button styling for homepage */
+.home-buttons .nav-btn {
+    background-color: #ffb703;
+    color: #000;
+    font-weight: bold;
+}
+
+.home-buttons .nav-btn:hover {
+    background-color: #fb8500;
+    color: white;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #f4f7f6);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ========== HEADER ========== */
+header {
+    background: linear-gradient(90deg, #0077b6, #0096c7);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ========== NAV BUTTONS (INDEX PAGE) ========== */
+.nav-btn {
+    background-color: #0077b6;
+    color: white;
+    padding: 14px 25px;
+    margin: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #023e8a;
+    transform: translateY(-3px);
+}
+
+/* ========== FORM STYLING (ADD & UPDATE) ========== */
+form {
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+form input[type="text"],
+form input[type="date"],
+form input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: #0077b6;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,119,182,0.4);
+}
+
+form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background-color: #023e8a;
+}
+
+/* ========== TABLE STYLING (VIEW PAGE) ========== */
+table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+table th {
+    background: #0077b6;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+table tr:hover {
+    background-color: #e3f2fd;
+}
+
+/* ========== ACTION LINKS ========== */
+table a {
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin: 2px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* Edit button */
+table a:first-child {
+    background-color: #28a745;
+    color: white;
+}
+
+table a:first-child:hover {
+    background-color: #1e7e34;
+}
+
+/* Delete button */
+table a:last-child {
+    background-color: #dc3545;
+    color: white;
+}
+
+table a:last-child:hover {
+    background-color: #b21f2d;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+    }
+
+    table {
+        width: 95%;
+        font-size: 14px;
+    }
+
+    .nav-btn {
+        display: block;
+        margin: 15px auto;
+    }
+}
